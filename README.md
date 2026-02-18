@@ -83,8 +83,6 @@ Categorical Crossentropy Loss
 📌 Comparison with Research Paper Results
 According to the research paper “EfficientNet Deep Learning Model for Satellite Image Classification Using the EuroSAT Dataset” (2025), the EfficientNet-B0 model achieved an overall classification accuracy of 98.1% and a macro F1-score of 0.98 on the EuroSAT dataset.
 
-In our implementation, the model achieved an overall test accuracy of XX% and a macro F1-score of XX.
-
 Although the performance may slightly differ from the reported results in the research paper, the model demonstrates competitive classification capability. The variation in results may be due to differences in:
 
 Number of training epochs
